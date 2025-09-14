@@ -1,0 +1,83 @@
+
+PetCare Website - Laravel 11
+
+This is a PetCare website built using Laravel 11, providing features such as appointment booking, doctor profiles, patient tracking, and more.
+
+Prerequisites:
+- PHP >= 8.1
+- Composer
+- Laravel 11
+- MySQL or any other relational database
+- Node.js and NPM (for front-end assets)
+
+Installation Steps:
+
+1. Clone the repository to your local machine:
+  git clone https://github.com/Aliza637/MindUnit_petCare.git
+   cd MindUnit_petCare
+
+2. Install PHP dependencies using Composer:
+   composer install
+
+3. Copy the .env.example file to .env:
+   cp .env.example .env
+
+4. Generate the application key:
+   php artisan key:generate
+
+5. Configure the database in .env (DB_CONNECTION, DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME, DB_PASSWORD)
+
+6. Run migrations to create necessary database tables:
+   php artisan migrate
+
+7. Seed the database with initial data (optional):
+   php artisan db:seed
+
+8. Install front-end dependencies using npm:
+   npm install
+
+9. Compile the front-end assets for development:
+   npm run dev
+
+10. Or compile assets for production:
+    npm run prod
+
+11. Start the development server:
+    php artisan serve
+
+Once the above commands are executed, the application should be running at http://localhost:8000
+
+Common Laravel Commands:
+
+Clear cache:
+php artisan cache:clear
+
+Run tests:
+php artisan test
+
+Create a new controller:
+php artisan make:controller ControllerName
+
+Create a new model:
+php artisan make:model ModelName
+
+Create a new migration:
+php artisan make:migration create_table_name
+
+Clear config cache:
+php artisan config:clear
+
+Generate the application key (if not already done):
+php artisan key:generate
+
+Features:
+- Appointment Booking: Book appointments for pets with veterinarians.
+- Doctor Profiles: View profiles of available veterinarians along with their expertise.
+- Patient Tracking: Track your pet's medical history, appointments, and treatments.
+- Vaccination Scheduling: Schedule and keep track of vaccination appointments for pets.
+
+License:
+This project is open-source and available under the MIT License.
+
+Support:
+For any issues or queries, please open an issue on the GitHub repository.

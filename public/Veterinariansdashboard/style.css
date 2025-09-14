@@ -1,0 +1,102 @@
+ :root {
+      --main-gold: #D4AF37;
+      --main-orange: #FF8C00;
+      --main-brown: 
+#d17834
+;
+      --main-gradient: linear-gradient(45deg, #D4AF37, #FF8C00);
+      --background: linear-gradient(to right, #8B4513, #D4AF37, #FF8C00);
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+
+.btn-warning {
+    background-color: var(--main-gold);
+    color: #000;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-warning:hover { background-color: var(--main-orange); transform: scale(1.05); }
+
+.btn-danger {
+    transition: all 0.3s ease;
+}
+.btn-danger:hover { transform: scale(1.05); }
+
+.card input.form-control { border-radius: 6px; }
+.form-label { font-weight: 500; }
+
+    /* Sidebar */
+    .left-sidebar {
+      width: 260px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      background: var(--main-brown);
+      color: #fff;
+      padding: 1rem;
+      transition: transform 0.3s ease;
+      z-index: 9999;
+      box-shadow: 3px 0 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .left-sidebar h4 {
+      color: white
+      ;
+    }
+
+    .left-sidebar a {
+      color: #fff;
+      text-decoration: none;
+      display: block;
+      padding: 0.6rem 0;
+      border-radius: 8px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .left-sidebar a:hover {
+      background: var(--main-gradient);
+      color: #fff;
+    }
+
+    /* Content wrapper */
+    .content-wrapper {
+      margin-left: 260px;
+      padding: 1rem;
+      transition: margin-left 0.3s ease;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: var(--main-brown) !important;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: bold;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 991px) {
+      .left-sidebar {
+        transform: translateX(-100%);
+      }
+      .left-sidebar.active {
+        transform: translateX(0);
+      }
+      .content-wrapper {
+        margin-left: 0 !important;
+      }
+    }
